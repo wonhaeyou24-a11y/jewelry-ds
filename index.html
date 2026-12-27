@@ -14,6 +14,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .wrap{width:100%;max-width:1168px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--border)}
 .quiet,.btn,.tile{font-family:inherit;color:var(--text);cursor:pointer}
+a.quiet{display:inline-flex;align-items:center;text-decoration:none}
 .quiet{min-height:44px;padding:0 12px;border:0;border-radius:999px;background:transparent;font-size:13px;font-weight:500}
 nav .quiet:hover{background:var(--accent-soft)}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--border-strong);background:var(--surface);font-size:13px;font-weight:500}
@@ -22,7 +23,7 @@ nav .quiet:hover{background:var(--accent-soft)}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .tile{display:flex;flex-direction:column;gap:12px;padding:0;border:0;background:transparent;text-align:left}
 .shot img{transition:transform 150ms ease}.shot:hover img,.tile:hover img{transform:scale(1.03)}
-@media (max-width:767px){.hero,.tiles{grid-template-columns:minmax(0,1fr)}.hero{gap:32px}.wrap{padding-left:16px;padding-right:16px}}
+@media (max-width:767px){.top .quiet{padding:0 8px}.top [data-home]{padding:0!important;font-size:15px!important}.top nav{gap:0!important}.hero,.tiles{grid-template-columns:minmax(0,1fr)}.hero{gap:32px}.wrap{padding-left:16px;padding-right:16px}}
 @media (prefers-reduced-motion: reduce){.shot img{transition:none}.shot:hover img,.tile:hover img{transform:none}}
 /* 카드 크기를 같게: 줄 수를 고정하고 넘치면 … (전체 글은 상세 시안서) */
 .clamp2,.clamp3{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
@@ -38,7 +39,7 @@ article.is-new{border-color:var(--info)!important;animation:new-glow 1.6s ease-i
 <div data-theme="light" style="min-height: 100vh; background: var(--bg); color: var(--text); line-height: 1.6; word-break: keep-all; font-family: Pretendard, -apple-system, 'Segoe UI', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
 <header class="top"><div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 64px">
 <button type="button" data-open="" data-home class="quiet" style="font-size: 18px; font-weight: 600; padding: 0">주얼리 디자인 컬렉션</button>
-<nav aria-label="바로가기" style="display: flex; gap: 4px"><button type="button" class="quiet" data-go="ring">반지</button><button type="button" class="quiet" data-go="earring">귀걸이</button><button type="button" class="quiet" data-go="necklace">목걸이</button></nav>
+<nav aria-label="바로가기" style="display: flex; gap: 4px"><button type="button" class="quiet" data-go="ring">반지</button><button type="button" class="quiet" data-go="earring">귀걸이</button><button type="button" class="quiet" data-go="necklace">목걸이</button><a class="quiet" href="learn.html">학습</a></nav>
 </div></header>
 <main>
 <div data-list class="wrap" style="display: flex; flex-direction: column; gap: 64px; padding-top: 48px; padding-bottom: 64px">
